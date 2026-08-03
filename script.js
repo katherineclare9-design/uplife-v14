@@ -152,18 +152,16 @@ const todaysEvent = todaysEvents[todaysEvents.length - 1];
 
     }
 
-    else if(todaysEvent.type === "Vacation"){
+else if(todaysEvent.type.trim().toLowerCase() === "vacation"){
 
-        userData.mode = "Vacation";
+    userData.mode = "Vacation";
 
-    }
+}
+else if(todaysEvent.type.trim().toLowerCase() === "event"){
 
-    else if(todaysEvent.type === "Event"){
+    userData.mode = "Event";
 
-        userData.mode = "Event";
-
-    }
-
+}
 
     saveUserData();
 
