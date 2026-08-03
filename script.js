@@ -1960,41 +1960,6 @@ content = `
 
 <div class="card">
 
-<h3>🌅 Morning</h3>
-
-
-${vacationWorkouts.morning.map(item=>`
-
-
-
-<label class="workout-item">
-
-
-<input
-
-type="checkbox"
-
-${userData.completedToday.includes(item) ? "checked":""}
-
-onchange="completeWorkout('${item}')"
-
-
-
->
-
-
-<span>${item}</span>
-
-
-</label>
-
-
-
-`).join("")}
-
-
-
-</div>
 
 
 
